@@ -24,6 +24,8 @@ Flam is not signed yet, so your system warns you the first time you open it:
 - **Windows:** click **More info**, then **Run anyway**. A PC with Smart App Control turned on does not allow it.
 - **Mac:** unzip it and move Flam to Applications. Open it and click **Done**. Then open System Settings > Privacy & Security and click **Open Anyway**.
 
+**Why the Mac warns, and why Flam is not in the App Store:** Apple asks developers for 99 US dollars a year, both for the App Store and for the signature that stops the warning. Flam does not have that yet. The warning says that Apple has not checked Flam. It does not say that Apple found something wrong.
+
 ## Support
 
 If Flam helps you, you can support it on Ko-fi:
